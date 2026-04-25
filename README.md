@@ -1,6 +1,6 @@
-# CoreAudioFix
+# CoreAudioFix For Mac
 
-一款用于解决 Apple Silicon（M 系列芯片）Mac 偶发音频爆音、破音问题的轻量工具。
+专为于解决 Apple Silicon（M系列芯片）Mac 偶发音频爆音、破音问题的轻量工具。
 
 ---
 
@@ -61,8 +61,8 @@ sudo killall coreaudiod
 
 ## 适用场景
 
-* M1 / M2 / M3 Mac 用户
-* 使用耳机时偶发爆音
+* M系列芯片的 Mac 用户
+* 使用耳机/外放时偶发爆音
 * 音频播放出现延迟或破裂
 * 直播 / 剪辑 / 音频工作中需要稳定音频输出
 
@@ -78,22 +78,19 @@ sudo killall coreaudiod
 
 ### 方法二：自动模式
 
-1. 打开设置
+1. 打开定时设置
 2. 启用“定时修复”
 3. 设置时间间隔
 
 ---
 
-## DMG 下载
+## DMG 下载（暂未发布）
 
 你可以通过以下方式获取 CoreAudioFix 安装包：
 
 * 提供的 DMG 安装文件（推荐）
 * 下载后拖入 Applications 文件夹即可使用
 
-下载地址：
-
-（在此放你的 DMG 下载链接）
 
 ---
 
